@@ -30,6 +30,21 @@ export const portfolioData = {
   },
   // Work Experience
   experience: [
+        {
+      company: "AI Signal",
+      role: "AI Engineer Intern",
+      period: "Sep 2026 – Dec 2026",
+      location: "Remote",
+      description: "Built and deployed data-driven AI pipelines, from large-scale data collection and cleaning to model development and API deployment.",
+      highlights: [
+        "Scraped and processed 10,000+ records from multiple web and document sources using Python-based pipelines",
+        "Cleaned and validated the dataset, removing duplicates and fixing schema errors, which improved data accuracy to 95%+",
+        "Trained and evaluated ML models with Scikit-learn, improving baseline performance by 15%",
+        "Deployed 3+ FastAPI/Flask endpoints serving model inferences, cutting manual processing time by 40%",
+        "Applied SHAP and Fairlearn to audit model behavior and flag bias across subgroups",
+      ],
+      technologies: ["Python", "Web Scraping", "Data Cleaning", "Scikit-learn", "FastAPI", "Flask", "SHAP", "Fairlearn"],
+    },
     {
       company: "IAFC",
       role: "Data Analyst (Intern)",
